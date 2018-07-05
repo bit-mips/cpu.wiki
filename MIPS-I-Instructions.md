@@ -129,7 +129,7 @@ CP0 instruction format:
 01000010000000000000000000funct
 
 |Name|Mnemonic|funct|Exception|
-|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|
 |Restore from exception|RFE|010000|Coprocessor Unusable|
 |TLB probe|TLBP|001000|Coprocessor Unusable|
 |Read indexed TLB entry|TLBR|000001|Coprocessor Unusable|
